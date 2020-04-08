@@ -7,7 +7,7 @@
 	Añadir extensiones:
 		- Git
 5) En VSC crear aplicacion react-memoro 'create-react-app react-memoro'
-6) Conectar el proyecto react de VSC con el repositorio de Github (https://www.youtube.com/watch?v=JFEq-6iNWMg&list=PUnTRoRTUqFaYJrfqpA9dgpA&index=183):
+6.1) DESDE VSC: Conectar el proyecto react de VSC con el repositorio de Github (https://www.youtube.com/watch?v=JFEq-6iNWMg&list=PUnTRoRTUqFaYJrfqpA9dgpA&index=183):
 	- Si no habiamos creado repositorio en Github lo creamos (react-memoro) y copiamos la url (desde el botón verde 'Clone or download'
 	- En el terminal abrimos nuestro proyecto creado, en mi caso 'C:\visual_studio_repo\react-memoro> code . '
 	- En el menu superior de VSC 'View> Command Palette' buscar 'Git:Inizialice repository' e inicializamos el que acabamos de crear 'C:\visual_studio_repo\react-memoro'
@@ -30,7 +30,7 @@
 	VER LAS DIFERENCIAS DE LAS RAMAS:  git diff remotes/react-memoro/master  master
 
 -----------------------------------------------------------------------------------------------------------------
-DESDE CONSOLA
+6.2.) DESDE CONSOLA DE GIT
 petri@DESKTOP-10V3P81 MINGW64 ~
 $ cd C:/Users/petri/visual_studio_repo/react-memoro
 
@@ -47,4 +47,19 @@ On branch master
 nothing to commit, working tree clean
 
 petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
-$ git
+$ git remote add origin https://github.com/abuenogi/react-memoro.git
+
+petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
+$ git push -f --set-upstream origin master
+Enumerating objects: 22, done.
+Counting objects: 100% (22/22), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (22/22), done.
+Writing objects: 100% (22/22), 174.52 KiB | 4.47 MiB/s, done.
+Total 22 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/abuenogi/react-memoro.git
+ + cbb6c11...a3c3019 master -> master (forced update)
+Branch 'master' set up to track remote branch 'master' from 'origin'.
+
+petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
+
