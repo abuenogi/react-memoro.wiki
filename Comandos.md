@@ -7,6 +7,7 @@
 	Añadir extensiones:
 		- Git
 5) En VSC crear aplicacion react-memoro 'create-react-app react-memoro'
+
 6.1) DESDE VSC: Conectar el proyecto react de VSC con el repositorio de Github (https://www.youtube.com/watch?v=JFEq-6iNWMg&list=PUnTRoRTUqFaYJrfqpA9dgpA&index=183):
 	- Si no habiamos creado repositorio en Github lo creamos (react-memoro) y copiamos la url (desde el botón verde 'Clone or download'
 	- En el terminal abrimos nuestro proyecto creado, en mi caso 'C:\visual_studio_repo\react-memoro> code . '
