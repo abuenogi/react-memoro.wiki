@@ -28,3 +28,23 @@
 		  remotes/react-memoro/master cbb6c11 Initial commit
 		  
 	VER LAS DIFERENCIAS DE LAS RAMAS:  git diff remotes/react-memoro/master  master
+
+-----------------------------------------------------------------------------------------------------------------
+DESDE CONSOLA
+petri@DESKTOP-10V3P81 MINGW64 ~
+$ cd C:/Users/petri/visual_studio_repo/react-memoro
+
+petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
+$ git init
+Reinitialized existing Git repository in C:/Users/petri/visual_studio_repo/react-memoro/.git/
+
+petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
+$ git add .
+
+petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
+$ git commit -m 'Primera versión'
+On branch master
+nothing to commit, working tree clean
+
+petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
+$ git
