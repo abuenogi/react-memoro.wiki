@@ -15,7 +15,11 @@ https://rogerdudler.github.io/git-guide/index.es.html
 
 CURSOS:
 https://www.udemy.com/course/react-js-inicia-en-el-mundo-de-los-frameworks-de-javascript/?ranMID=39197&ranEAID=hL3Qp0zRBOc&ranSiteID=hL3Qp0zRBOc-tHpYOOh0yAmKSTg2FB2JVw&LSNPUBID=hL3Qp0zRBOc
+
 Dirección de proyectos en GitHub - Martin Vega
+
 https://www.youtube.com/watch?v=u-ul1LSaJ5w
+
 Gestión ágil con Scrum en Github usando la extensión Zenhub
+
 https://www.youtube.com/watch?v=XglfYi36WMA
