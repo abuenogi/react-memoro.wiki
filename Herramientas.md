@@ -1,6 +1,6 @@
 Herramientas utilizadas
 
-VISUAL STUDIO CODE:
+**VISUAL STUDIO CODE:**
 Extensiones:
   - VS Live Share Extension Pack.
   - Bracket Pair Colorizer
