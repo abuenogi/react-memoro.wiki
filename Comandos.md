@@ -42,6 +42,8 @@ Reinitialized existing Git repository in C:/Users/petri/visual_studio_repo/react
 petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
 $ git add .
 
+
+
 petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
 $ git commit -m 'Primera versión'
 On branch master
@@ -63,4 +65,9 @@ To https://github.com/abuenogi/react-memoro.git
 Branch 'master' set up to track remote branch 'master' from 'origin'.
 
 petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
+
+
+
+Se instala github pages: 
+npm i -D gh-pages
 
