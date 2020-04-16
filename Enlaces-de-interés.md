@@ -27,6 +27,6 @@ https://www.youtube.com/watch?v=XglfYi36WMA
 https://blog.michelletorres.mx/deploy-de-una-aplicacion-react-a-github-pages/
 https://platzi.com/tutoriales/1548-react/4065-guia-para-usar-github-pages-en-tus-proyectos-de-reactjs/
 
-CURSOS REACT YOUTUBE:
+**CURSOS REACT YOUTUBE:**
 https://www.youtube.com/channel/UCtJq04Cs5C3Z_WJxa_gW6JA
 
