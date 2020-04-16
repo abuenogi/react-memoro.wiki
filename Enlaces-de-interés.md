@@ -22,4 +22,8 @@ https://www.youtube.com/watch?v=u-ul1LSaJ5w
 
 Gestión ágil con Scrum en Github usando la extensión Zenhub
 
+DESPLEGAR APP REACT en GITHUB-PAGES:
+https://blog.michelletorres.mx/deploy-de-una-aplicacion-react-a-github-pages/
+https://platzi.com/tutoriales/1548-react/4065-guia-para-usar-github-pages-en-tus-proyectos-de-reactjs/
+
 https://www.youtube.com/watch?v=XglfYi36WMA
