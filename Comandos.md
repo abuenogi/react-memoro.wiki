@@ -72,6 +72,6 @@ Se instala github pages:
 npm i -D gh-pages
 
 
-7) Instalar bootstrap
+7) Instalar bootstrap https://react-bootstrap.github.io/getting-started/introduction
 
-npm install bootstrap
+npm install react-bootstrap bootstrap
