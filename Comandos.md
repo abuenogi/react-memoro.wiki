@@ -75,3 +75,10 @@ npm i -D gh-pages
 7) Instalar bootstrap https://react-bootstrap.github.io/getting-started/introduction
 
 npm install react-bootstrap bootstrap
+
+
+***
+DESINSTALAR:
+
+npm uninstall -g <name> --save --> npm uninstall -g bootstrap --save (elimina globalmente incluidas dependencias o package.json )
+***
