@@ -71,3 +71,7 @@ petri@DESKTOP-10V3P81 MINGW64 ~/visual_studio_repo/react-memoro (master)
 Se instala github pages: 
 npm i -D gh-pages
 
+
+7) Instalar bootstrap
+
+npm install bootstrap
