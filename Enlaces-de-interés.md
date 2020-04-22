@@ -30,3 +30,10 @@ https://platzi.com/tutoriales/1548-react/4065-guia-para-usar-github-pages-en-tus
 **CURSOS REACT YOUTUBE:**
 https://www.youtube.com/channel/UCtJq04Cs5C3Z_WJxa_gW6JA
 
+
+***
+
+**Librerías para hacer responsivas las app:**
+
+react-responsive (https://www.npmjs.com/package/react-responsive)
+react-media (https://github.com/ReactTraining/react-media)
