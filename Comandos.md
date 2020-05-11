@@ -103,3 +103,11 @@ DESINSTALAR:
 
 npm uninstall -g <name> --save --> npm uninstall -g bootstrap --save (elimina globalmente incluidas dependencias o package.json )
 ***
+
+
+
+npm i --save @fortawesome/fontawesome-svg-core 
+npm i --save @fortawesome/free-solid-svg-icons 
+npm i --save @fortawesome/react-fontawesome
+npm i --save @fortawesome/free-brands-svg-icons
+npm i --save @fortawesome/free-regular-svg-icons
